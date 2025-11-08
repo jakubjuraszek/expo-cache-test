@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "expo-cache-control-repro",
+    "slug": "expo-cache-control-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "51.0.0"
+  }
+}
+
+
+
+
+
+
